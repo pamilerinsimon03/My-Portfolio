@@ -11,22 +11,15 @@ const experiences = [
     company: "Apps&Scripts Technologies",
     title: "Frontend Developer",
     period: "Dec 2023 - April 2025",
-    description: "Built responsive web apps with React.js and Tailwind, boosting usability by 20%. Integrated Python automation workflows, saving team hours weekly and optimizing apps for mobile, which increased traffic by 15%.",
-    tags: ["Development", "UI/UX Design", "Product Design"]
+    description: "Built responsive web applications with React.js and Tailwind CSS, improving mobile usability and overall site traffic. Integrated Python automation workflows to streamline recurring team operations.",
+    tags: ["Frontend Development", "UI/UX Design", "Product Design"]
   },
   {
     company: "3MTT Nigeria",
     title: "Product Design Tutor",
     period: "Aug 2024 - Nov 2024",
-    description: "Guided students in product design fundamentals and delivered hands-on lessons in HTML, CSS, & React.js. Mentored students on project workflows and job readiness, helping them ship functional projects and improve portfolio quality.",
-    tags: ["Teaching", "Product Design", "Mentorship"]
-  },
-  {
-    company: "Premium Print House Designs",
-    title: "Graphic Designer",
-    period: "April 2023 - June 2023",
-    description: "Designed branding and marketing assets that increased client recognition by 20%. Collaborated on web layouts and digital graphics, improving user engagement and gaining design experience that now enhances my frontend work.",
-    tags: ["Graphic Design", "Branding", "Marketing"]
+    description: "Taught product design fundamentals alongside practical lessons in HTML, CSS, and React.js. Mentored students through end-to-end project workflows to ship functional applications and case studies.",
+    tags: ["Product Design", "Frontend Mentorship", "UI Systems"]
   },
 ];
 
@@ -57,7 +50,7 @@ export function Experience() {
             animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 20 }}
             transition={{ duration: 0.6, delay: 0.4 }}
           >
-            My professional journey through the world of software development.
+            My work across web engineering, product design, and technical mentorship.
           </motion.p>
         </motion.div>
         <motion.div 

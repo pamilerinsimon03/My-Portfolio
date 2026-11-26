@@ -47,11 +47,11 @@ export function Hero() {
               >
                 <TypeAnimation
                   sequence={[
-                    "I Build Apps",
+                    "I Build Web Apps",
                     2000,
-                    "I Design Brands",
+                    "I Design Digital Products",
                     2000,
-                    "I Edit Stories",
+                    "I Engineer Full-Stack Systems",
                     2000,
                   ]}
                   wrapper="span"
@@ -66,7 +66,7 @@ export function Hero() {
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.6, delay: 0.9 }}
               >
-                Merging technical expertise with creative vision. I build scalable applications, craft compelling brand identities, and tell engaging visual stories.
+                Full-stack web developer and product designer focused on clear interfaces, resilient backend architecture, and practical software for finance, healthcare, education, and commerce.
               </motion.p>
             </div>
             <motion.div 
@@ -165,9 +165,9 @@ export function Hero() {
                 animate="visible"
               >
                 {[
-                  "React.js", "Next.js", "Python", "Tailwind CSS", 
-                  "Figma", "UI/UX", "Premiere Pro", "After Effects",
-                  "TypeScript", "PHP & MySQL", "Graphic Design"
+                  "React", "Next.js", "TypeScript", "Python",
+                  "Tailwind CSS", "FastAPI", "PostgreSQL", "PHP & MySQL",
+                  "Figma", "UI/UX", "Product Design"
                 ].map((skill, index) => (
                   <motion.div
                     key={skill}

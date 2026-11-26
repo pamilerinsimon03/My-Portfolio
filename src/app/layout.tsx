@@ -6,8 +6,17 @@ import { PageLoaderWrapper } from '@/components/page-loader-wrapper';
 import { CursorTrail } from '@/components/cursor-trail';
 
 export const metadata: Metadata = {
-  title: "Olaniran Pamilerin's Portfolio",
-  description: "Frontend Developer (React.js, Tailwind, Bootstrap, JavaScript) | Python Programmer | Building Functional & Beautiful User Experiences",
+  title: "Olaniran Pamilerin | Web Developer & Product Designer",
+  description:
+    "Full-stack web developer and product designer building Next.js, React, TypeScript, and Python applications with clear user interfaces and dependable system architecture.",
+  openGraph: {
+    title: "Olaniran Pamilerin | Web Developer & Product Designer",
+    description:
+      "Selected web engineering and product design case studies: OmniCrypto, DFMS, Nspired Ink Publications, and RxShield.",
+    url: "https://pamilerin-portfolio.vercel.app/",
+    siteName: "Olaniran Pamilerin Portfolio",
+    type: "website",
+  },
 };
 
 export default function RootLayout({

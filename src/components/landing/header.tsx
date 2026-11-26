@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
 import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { Menu, Moon, Sun, Github, Linkedin, Mail } from "lucide-react";
@@ -85,6 +86,8 @@ export function Header() {
   const [open, setOpen] = React.useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMounted, setIsMounted] = useState(false);
+  const pathname = usePathname();
+  const router = useRouter();
   const { scrollY } = useScroll();
   const headerOpacity = useTransform(scrollY, [0, 100], [0.8, 0.95]);
   const headerBlur = useTransform(scrollY, [0, 100], [8, 20]);
@@ -98,11 +101,15 @@ export function Header() {
   }, [scrollY]);
 
   const scrollTo = (id: string) => {
+    setOpen(false);
+    if (pathname !== "/") {
+      router.push(`/#${id}`);
+      return;
+    }
     const element = document.getElementById(id);
     if (element) {
       element.scrollIntoView({ behavior: "smooth" });
     }
-    setOpen(false);
   };
 
   return (
@@ -124,7 +131,7 @@ export function Header() {
         whileHover={{ scale: 1.05 }}
         transition={{ duration: 0.2 }}
       >
-        <Link href="#" className="flex items-center justify-center gap-2" prefetch={false}>
+        <Link href="/" className="flex items-center justify-center gap-2" prefetch={false}>
           <span className="font-headline font-semibold text-lg">Olaniran Pamilerin</span>
         </Link>
       </motion.div>
@@ -188,7 +195,7 @@ export function Header() {
         <SheetContent side="left" className="flex flex-col p-6">
             <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
             <div className="p-4 border-b flex justify-between items-center">
-                <Link href="#" className="flex items-center gap-2" prefetch={false} onClick={() => setOpen(false)}>
+                <Link href="/" className="flex items-center gap-2" prefetch={false} onClick={() => setOpen(false)}>
                     <span className="font-headline font-semibold text-lg">Olaniran Pamilerin</span>
                 </Link>
             </div>
@@ -213,7 +220,7 @@ export function Header() {
                         <Link href="https://github.com/pamilerinsimon03" target="_blank"><Github className="h-5 w-5"/></Link>
                     </Button>
                     <Button variant="ghost" size="icon" asChild>
-                        <Link href="https://www.linkedin.com/in/olaniranpamilerin" target="_blank"><Linkedin className="h-5 w-5"/></Link>
+                        <Link href="https://www.linkedin.com/in/simonpamilerin" target="_blank"><Linkedin className="h-5 w-5"/></Link>
                     </Button>
                     <Button variant="ghost" size="icon" asChild>
                         <Link href="mailto:pamilerinsimon03@gmail.com"><Mail className="h-5 w-5"/></Link>
