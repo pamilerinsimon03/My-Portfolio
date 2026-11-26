@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     title: "Olaniran Pamilerin | Web Developer & Product Designer",
     description:
       "Selected web engineering and product design case studies: OmniCrypto, DFMS, Nspired Ink Publications, and RxShield.",
-    url: "https://pamilerin-portfolio.vercel.app/",
+    url: "https://pamilerinportfolio.vercel.app/",
     siteName: "Olaniran Pamilerin Portfolio",
     type: "website",
   },

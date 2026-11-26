@@ -86,12 +86,14 @@ export function CaseStudyView({ project, prevProject, nextProject }: CaseStudyVi
                 </Link>
               </Button>
             )}
-            <Button variant="outline" asChild className="gap-2">
-              <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer">
-                <Github className="h-4 w-4" />
-                <span>View Source Code</span>
-              </Link>
-            </Button>
+            {project.githubUrl && (
+              <Button variant="outline" asChild className="gap-2">
+                <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer">
+                  <Github className="h-4 w-4" />
+                  <span>View Source Code</span>
+                </Link>
+              </Button>
+            )}
           </div>
 
           {/* Primary Cover */}

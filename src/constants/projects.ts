@@ -31,7 +31,6 @@ export const projects: Project[] = [
       "/images/projects/omnicrypto/mobile-dashboard.webp",
     ],
     liveUrl: "https://omnicrypto.vercel.app/",
-    githubUrl: "https://github.com/pamilerinsimon03/OmniCrypto-V2",
     caseStudy: {
       overview: {
         summary:
@@ -239,7 +238,6 @@ export const projects: Project[] = [
       "/images/projects/nspired-ink/mobile-home.webp",
     ],
     liveUrl: "https://www.nspiredinkk.com/",
-    githubUrl: "https://github.com/pamilerinsimon03/Nspired-Web",
     caseStudy: {
       overview: {
         summary:

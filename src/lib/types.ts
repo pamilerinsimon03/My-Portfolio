@@ -34,6 +34,6 @@ export interface Project {
   coverImage: string;
   images: string[];
   liveUrl?: string;
-  githubUrl: string;
+  githubUrl?: string;
   caseStudy: ProjectCaseStudy;
 }

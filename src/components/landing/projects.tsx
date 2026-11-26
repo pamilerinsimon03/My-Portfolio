@@ -204,12 +204,14 @@ function ProjectCard({ project }: { project: Project }) {
             </Link>
           </Button>
           <div className="flex items-center gap-2">
-            <Button variant="outline" size="sm" asChild className="gap-1.5">
-              <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer">
-                <Github className="h-4 w-4" />
-                <span>GitHub</span>
-              </Link>
-            </Button>
+            {project.githubUrl && (
+              <Button variant="outline" size="sm" asChild className="gap-1.5">
+                <Link href={project.githubUrl} target="_blank" rel="noopener noreferrer">
+                  <Github className="h-4 w-4" />
+                  <span>GitHub</span>
+                </Link>
+              </Button>
+            )}
             {project.liveUrl && (
               <Button variant="secondary" size="sm" asChild className="gap-1.5">
                 <Link href={project.liveUrl} target="_blank" rel="noopener noreferrer">
